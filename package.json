@@ -1,0 +1,21 @@
+{
+  "name": "doctore_application_back_end",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/serever.js",
+    "dev": "nodemon src/serever.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "loader": "^2.1.1",
+    "mongoose": "^9.7.4"
+  }
+}
